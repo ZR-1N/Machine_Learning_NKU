@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+__MACOSX/
+._*
+report/
+outputs/.mplconfig/
+*.zip

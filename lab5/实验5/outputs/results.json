@@ -1,0 +1,160 @@
+{
+  "configuration": {
+    "seed_blobs": 42,
+    "seed_moons": 0,
+    "n_blobs": 450,
+    "n_moons": 400,
+    "k_values": [
+      2,
+      3,
+      5,
+      6
+    ],
+    "linkages": [
+      "single",
+      "complete",
+      "average"
+    ],
+    "benchmark_repeats": 3
+  },
+  "datasets": {
+    "blobs": {
+      "n_samples": 450,
+      "n_features": 2,
+      "reference_counts": [
+        150,
+        150,
+        150
+      ],
+      "results": {
+        "single": {
+          "n_clusters": 3,
+          "ari": -9.876689531202931e-06,
+          "silhouette": 0.10482063031103993,
+          "cluster_sizes": [
+            448,
+            1,
+            1
+          ],
+          "fit_seconds": 0.35725649999221787
+        },
+        "complete": {
+          "n_clusters": 3,
+          "ari": 0.5646375684066337,
+          "silhouette": 0.44229221144065706,
+          "cluster_sizes": [
+            111,
+            125,
+            214
+          ],
+          "fit_seconds": 0.5289582000114024
+        },
+        "average": {
+          "n_clusters": 3,
+          "ari": 0.7817407670281378,
+          "silhouette": 0.5103118579782709,
+          "cluster_sizes": [
+            159,
+            155,
+            136
+          ],
+          "fit_seconds": 0.5537422000052175
+        }
+      }
+    },
+    "moons": {
+      "n_samples": 400,
+      "n_features": 2,
+      "reference_counts": [
+        200,
+        200
+      ],
+      "results": {
+        "single": {
+          "n_clusters": 3,
+          "ari": 0.9950124376554706,
+          "silhouette": 0.18959045982975836,
+          "cluster_sizes": [
+            199,
+            200,
+            1
+          ],
+          "fit_seconds": 0.23669520000112243
+        },
+        "complete": {
+          "n_clusters": 3,
+          "ari": 0.7733285249080807,
+          "silhouette": 0.41244881582348897,
+          "cluster_sizes": [
+            131,
+            200,
+            69
+          ],
+          "fit_seconds": 0.41540339999482967
+        },
+        "average": {
+          "n_clusters": 3,
+          "ari": 0.7703175463823692,
+          "silhouette": 0.42097406860719305,
+          "cluster_sizes": [
+            200,
+            129,
+            71
+          ],
+          "fit_seconds": 0.4312456000043312
+        }
+      }
+    }
+  },
+  "boundary_comparison": {
+    "n_different": 97,
+    "n_samples": 450,
+    "contingency": [
+      [
+        92,
+        19,
+        0
+      ],
+      [
+        0,
+        125,
+        0
+      ],
+      [
+        67,
+        11,
+        136
+      ]
+    ],
+    "partition_ari": 0.4941012750121678
+  },
+  "moons_k2": {
+    "single": {
+      "n_clusters": 2,
+      "ari": 1.0,
+      "silhouette": 0.4692425857265555,
+      "cluster_sizes": [
+        200,
+        200
+      ]
+    },
+    "complete": {
+      "n_clusters": 2,
+      "ari": 1.0,
+      "silhouette": 0.4692425857265555,
+      "cluster_sizes": [
+        200,
+        200
+      ]
+    },
+    "average": {
+      "n_clusters": 2,
+      "ari": 1.0,
+      "silhouette": 0.4692425857265555,
+      "cluster_sizes": [
+        200,
+        200
+      ]
+    }
+  }
+}
