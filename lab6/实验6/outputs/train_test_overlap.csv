@@ -1,0 +1,10 @@
+﻿dataset,test_id,train_id,test_label,train_label,label_conflict
+1,1,5,是,是,False
+1,3,2,是,是,False
+1,4,16,是,否,True
+1,5,5,是,是,False
+1,6,6,否,是,True
+1,7,7,否,是,True
+1,9,9,否,否,False
+2,4,9,否,否,False
+2,5,10,否,否,False

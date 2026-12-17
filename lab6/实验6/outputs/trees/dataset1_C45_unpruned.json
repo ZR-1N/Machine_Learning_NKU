@@ -1,0 +1,220 @@
+{
+  "prediction": "否",
+  "counts": {
+    "是": 8,
+    "否": 8
+  },
+  "n_samples": 16,
+  "depth": 0,
+  "feature": "纹理",
+  "kind": "categorical",
+  "threshold": null,
+  "left_values": [],
+  "known_values": [
+    "模糊",
+    "清晰",
+    "稍糊"
+  ],
+  "children": {
+    "模糊": {
+      "prediction": "否",
+      "counts": {
+        "否": 3
+      },
+      "n_samples": 3,
+      "depth": 1,
+      "feature": null,
+      "kind": null,
+      "threshold": null,
+      "left_values": [],
+      "known_values": [],
+      "children": {},
+      "gain": 0.0,
+      "gain_ratio": 0.0,
+      "weighted_gini": 0.0,
+      "stop_reason": "pure"
+    },
+    "清晰": {
+      "prediction": "是",
+      "counts": {
+        "是": 7,
+        "否": 1
+      },
+      "n_samples": 8,
+      "depth": 1,
+      "feature": "根蒂",
+      "kind": "categorical",
+      "threshold": null,
+      "left_values": [],
+      "known_values": [
+        "硬挺",
+        "稍蜷",
+        "蜷缩"
+      ],
+      "children": {
+        "硬挺": {
+          "prediction": "否",
+          "counts": {
+            "否": 1
+          },
+          "n_samples": 1,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        },
+        "稍蜷": {
+          "prediction": "是",
+          "counts": {
+            "是": 2
+          },
+          "n_samples": 2,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        },
+        "蜷缩": {
+          "prediction": "是",
+          "counts": {
+            "是": 5
+          },
+          "n_samples": 5,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        }
+      },
+      "gain": 0.5435644431995964,
+      "gain_ratio": 0.4185144445577853,
+      "weighted_gini": 0.0,
+      "stop_reason": ""
+    },
+    "稍糊": {
+      "prediction": "否",
+      "counts": {
+        "是": 1,
+        "否": 4
+      },
+      "n_samples": 5,
+      "depth": 1,
+      "feature": "敲声",
+      "kind": "categorical",
+      "threshold": null,
+      "left_values": [],
+      "known_values": [
+        "沉闷",
+        "浊响"
+      ],
+      "children": {
+        "沉闷": {
+          "prediction": "否",
+          "counts": {
+            "否": 3
+          },
+          "n_samples": 3,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        },
+        "浊响": {
+          "prediction": "否",
+          "counts": {
+            "是": 1,
+            "否": 1
+          },
+          "n_samples": 2,
+          "depth": 2,
+          "feature": "色泽",
+          "kind": "categorical",
+          "threshold": null,
+          "left_values": [],
+          "known_values": [
+            "乌黑",
+            "青绿"
+          ],
+          "children": {
+            "乌黑": {
+              "prediction": "是",
+              "counts": {
+                "是": 1
+              },
+              "n_samples": 1,
+              "depth": 3,
+              "feature": null,
+              "kind": null,
+              "threshold": null,
+              "left_values": [],
+              "known_values": [],
+              "children": {},
+              "gain": 0.0,
+              "gain_ratio": 0.0,
+              "weighted_gini": 0.0,
+              "stop_reason": "pure"
+            },
+            "青绿": {
+              "prediction": "否",
+              "counts": {
+                "否": 1
+              },
+              "n_samples": 1,
+              "depth": 3,
+              "feature": null,
+              "kind": null,
+              "threshold": null,
+              "left_values": [],
+              "known_values": [],
+              "children": {},
+              "gain": 0.0,
+              "gain_ratio": 0.0,
+              "weighted_gini": 0.0,
+              "stop_reason": "pure"
+            }
+          },
+          "gain": 1.0,
+          "gain_ratio": 1.0,
+          "weighted_gini": 0.0,
+          "stop_reason": ""
+        }
+      },
+      "gain": 0.3219280948873623,
+      "gain_ratio": 0.33155970728682876,
+      "weighted_gini": 0.2,
+      "stop_reason": ""
+    }
+  },
+  "gain": 0.5026152487479011,
+  "gain_ratio": 0.34024469543086705,
+  "weighted_gini": 0.20937499999999995,
+  "stop_reason": ""
+}

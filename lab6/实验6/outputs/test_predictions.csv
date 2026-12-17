@@ -1,0 +1,81 @@
+﻿dataset,algorithm,stage,test_id,true_label,prediction,correct,fallback,path
+1,ID3,unpruned,1,是,是,True,False,纹理=清晰 → 根蒂=蜷缩 → 预测=是
+1,ID3,unpruned,2,是,是,True,False,纹理=清晰 → 根蒂=稍蜷 → 预测=是
+1,ID3,unpruned,3,是,是,True,False,纹理=清晰 → 根蒂=蜷缩 → 预测=是
+1,ID3,unpruned,4,是,否,False,False,纹理=稍糊 → 色泽=青绿 → 预测=否
+1,ID3,unpruned,5,是,是,True,False,纹理=清晰 → 根蒂=蜷缩 → 预测=是
+1,ID3,unpruned,6,否,是,False,False,纹理=清晰 → 根蒂=稍蜷 → 预测=是
+1,ID3,unpruned,7,否,是,False,False,纹理=稍糊 → 色泽=乌黑 → 敲声=浊响 → 预测=是
+1,ID3,unpruned,8,否,否,True,False,纹理=模糊 → 预测=否
+1,ID3,unpruned,9,否,否,True,False,纹理=稍糊 → 色泽=乌黑 → 敲声=沉闷 → 预测=否
+1,ID3,unpruned,10,否,否,True,False,纹理=模糊 → 预测=否
+1,ID3,pruned,1,是,是,True,False,纹理=清晰 → 预测=是
+1,ID3,pruned,2,是,是,True,False,纹理=清晰 → 预测=是
+1,ID3,pruned,3,是,是,True,False,纹理=清晰 → 预测=是
+1,ID3,pruned,4,是,否,False,False,纹理=稍糊 → 预测=否
+1,ID3,pruned,5,是,是,True,False,纹理=清晰 → 预测=是
+1,ID3,pruned,6,否,是,False,False,纹理=清晰 → 预测=是
+1,ID3,pruned,7,否,否,True,False,纹理=稍糊 → 预测=否
+1,ID3,pruned,8,否,否,True,False,纹理=模糊 → 预测=否
+1,ID3,pruned,9,否,否,True,False,纹理=稍糊 → 预测=否
+1,ID3,pruned,10,否,否,True,False,纹理=模糊 → 预测=否
+1,C4.5,unpruned,1,是,是,True,False,纹理=清晰 → 根蒂=蜷缩 → 预测=是
+1,C4.5,unpruned,2,是,是,True,False,纹理=清晰 → 根蒂=稍蜷 → 预测=是
+1,C4.5,unpruned,3,是,是,True,False,纹理=清晰 → 根蒂=蜷缩 → 预测=是
+1,C4.5,unpruned,4,是,否,False,False,纹理=稍糊 → 敲声=沉闷 → 预测=否
+1,C4.5,unpruned,5,是,是,True,False,纹理=清晰 → 根蒂=蜷缩 → 预测=是
+1,C4.5,unpruned,6,否,是,False,False,纹理=清晰 → 根蒂=稍蜷 → 预测=是
+1,C4.5,unpruned,7,否,是,False,False,纹理=稍糊 → 敲声=浊响 → 色泽=乌黑 → 预测=是
+1,C4.5,unpruned,8,否,否,True,False,纹理=模糊 → 预测=否
+1,C4.5,unpruned,9,否,否,True,False,纹理=稍糊 → 敲声=沉闷 → 预测=否
+1,C4.5,unpruned,10,否,否,True,False,纹理=模糊 → 预测=否
+1,C4.5,pruned,1,是,是,True,False,纹理=清晰 → 预测=是
+1,C4.5,pruned,2,是,是,True,False,纹理=清晰 → 预测=是
+1,C4.5,pruned,3,是,是,True,False,纹理=清晰 → 预测=是
+1,C4.5,pruned,4,是,否,False,False,纹理=稍糊 → 预测=否
+1,C4.5,pruned,5,是,是,True,False,纹理=清晰 → 预测=是
+1,C4.5,pruned,6,否,是,False,False,纹理=清晰 → 预测=是
+1,C4.5,pruned,7,否,否,True,False,纹理=稍糊 → 预测=否
+1,C4.5,pruned,8,否,否,True,False,纹理=模糊 → 预测=否
+1,C4.5,pruned,9,否,否,True,False,纹理=稍糊 → 预测=否
+1,C4.5,pruned,10,否,否,True,False,纹理=模糊 → 预测=否
+1,CART,unpruned,1,是,是,True,False,"纹理∉['模糊', '稍糊'] → 根蒂∉['硬挺'] → 预测=是"
+1,CART,unpruned,2,是,是,True,False,"纹理∉['模糊', '稍糊'] → 根蒂∉['硬挺'] → 预测=是"
+1,CART,unpruned,3,是,是,True,False,"纹理∉['模糊', '稍糊'] → 根蒂∉['硬挺'] → 预测=是"
+1,CART,unpruned,4,是,否,False,False,"纹理∈['模糊', '稍糊'] → 色泽∉['乌黑'] → 预测=否"
+1,CART,unpruned,5,是,是,True,False,"纹理∉['模糊', '稍糊'] → 根蒂∉['硬挺'] → 预测=是"
+1,CART,unpruned,6,否,是,False,False,"纹理∉['模糊', '稍糊'] → 根蒂∉['硬挺'] → 预测=是"
+1,CART,unpruned,7,否,是,False,False,"纹理∈['模糊', '稍糊'] → 色泽∈['乌黑'] → 敲声∉['沉闷'] → 预测=是"
+1,CART,unpruned,8,否,否,True,False,"纹理∈['模糊', '稍糊'] → 色泽∉['乌黑'] → 预测=否"
+1,CART,unpruned,9,否,否,True,False,"纹理∈['模糊', '稍糊'] → 色泽∈['乌黑'] → 敲声∈['沉闷'] → 预测=否"
+1,CART,unpruned,10,否,否,True,False,"纹理∈['模糊', '稍糊'] → 色泽∉['乌黑'] → 预测=否"
+1,CART,pruned,1,是,是,True,False,"纹理∉['模糊', '稍糊'] → 预测=是"
+1,CART,pruned,2,是,是,True,False,"纹理∉['模糊', '稍糊'] → 预测=是"
+1,CART,pruned,3,是,是,True,False,"纹理∉['模糊', '稍糊'] → 预测=是"
+1,CART,pruned,4,是,否,False,False,"纹理∈['模糊', '稍糊'] → 预测=否"
+1,CART,pruned,5,是,是,True,False,"纹理∉['模糊', '稍糊'] → 预测=是"
+1,CART,pruned,6,否,是,False,False,"纹理∉['模糊', '稍糊'] → 预测=是"
+1,CART,pruned,7,否,否,True,False,"纹理∈['模糊', '稍糊'] → 预测=否"
+1,CART,pruned,8,否,否,True,False,"纹理∈['模糊', '稍糊'] → 预测=否"
+1,CART,pruned,9,否,否,True,False,"纹理∈['模糊', '稍糊'] → 预测=否"
+1,CART,pruned,10,否,否,True,False,"纹理∈['模糊', '稍糊'] → 预测=否"
+2,C4.5,unpruned,1,是,是,True,False,密度>0.3815 → 纹理=清晰 → 预测=是
+2,C4.5,unpruned,2,是,是,True,False,密度>0.3815 → 纹理=稍糊 → 密度≤0.5600 → 预测=是
+2,C4.5,unpruned,3,是,否,False,False,密度≤0.3815 → 预测=否
+2,C4.5,unpruned,4,否,否,True,False,密度>0.3815 → 纹理=稍糊 → 密度>0.5600 → 预测=否
+2,C4.5,unpruned,5,否,否,True,False,密度≤0.3815 → 预测=否
+2,C4.5,pruned,1,是,是,True,False,密度>0.3815 → 纹理=清晰 → 预测=是
+2,C4.5,pruned,2,是,否,False,False,密度>0.3815 → 纹理=稍糊 → 预测=否
+2,C4.5,pruned,3,是,否,False,False,密度≤0.3815 → 预测=否
+2,C4.5,pruned,4,否,否,True,False,密度>0.3815 → 纹理=稍糊 → 预测=否
+2,C4.5,pruned,5,否,否,True,False,密度≤0.3815 → 预测=否
+2,CART,unpruned,1,是,是,True,False,"纹理∉['模糊', '稍糊'] → 密度>0.3815 → 预测=是"
+2,CART,unpruned,2,是,否,False,False,"纹理∈['模糊', '稍糊'] → 色泽∉['乌黑'] → 预测=否"
+2,CART,unpruned,3,是,否,False,False,"纹理∉['模糊', '稍糊'] → 密度≤0.3815 → 预测=否"
+2,CART,unpruned,4,否,否,True,False,"纹理∈['模糊', '稍糊'] → 色泽∈['乌黑'] → 敲声∈['沉闷'] → 预测=否"
+2,CART,unpruned,5,否,否,True,False,"纹理∉['模糊', '稍糊'] → 密度≤0.3815 → 预测=否"
+2,CART,pruned,1,是,是,True,False,"纹理∉['模糊', '稍糊'] → 预测=是"
+2,CART,pruned,2,是,否,False,False,"纹理∈['模糊', '稍糊'] → 预测=否"
+2,CART,pruned,3,是,是,True,False,"纹理∉['模糊', '稍糊'] → 预测=是"
+2,CART,pruned,4,否,否,True,False,"纹理∈['模糊', '稍糊'] → 预测=否"
+2,CART,pruned,5,否,是,False,False,"纹理∉['模糊', '稍糊'] → 预测=是"

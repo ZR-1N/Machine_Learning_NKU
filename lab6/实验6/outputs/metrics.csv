@@ -1,0 +1,11 @@
+﻿dataset,algorithm,stage,max_depth,train_accuracy,test_accuracy,test_correct,test_total,macro_f1,nodes,leaves,depth
+1,ID3,unpruned,unlimited,1.0,0.7,7,10,0.696969696969697,12,8,3
+1,ID3,pruned,1,0.875,0.8,8,10,0.8,4,3,1
+1,C4.5,unpruned,unlimited,1.0,0.7,7,10,0.696969696969697,11,7,3
+1,C4.5,pruned,1,0.875,0.8,8,10,0.8,4,3,1
+1,CART,unpruned,unlimited,1.0,0.7,7,10,0.696969696969697,9,5,3
+1,CART,pruned,1,0.875,0.8,8,10,0.8,3,2,1
+2,C4.5,unpruned,unlimited,1.0,0.8,4,5,0.8,8,5,3
+2,C4.5,pruned,2,0.9411764705882353,0.6,3,5,0.5833333333333333,6,4,2
+2,CART,unpruned,unlimited,1.0,0.6,3,5,0.5833333333333333,9,5,3
+2,CART,pruned,1,0.8235294117647058,0.6,3,5,0.5833333333333333,3,2,1

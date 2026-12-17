@@ -1,0 +1,670 @@
+{
+  "configuration": {
+    "labels": [
+      "否",
+      "是"
+    ],
+    "depth_definition": "root depth = 0",
+    "pruning": "training-only leave-one-out depth selection",
+    "tie_break": "否 before 是; original feature order; ascending thresholds"
+  },
+  "audit": {
+    "1": {
+      "train_shape": [
+        16,
+        6
+      ],
+      "test_shape": [
+        10,
+        6
+      ],
+      "features": [
+        "色泽",
+        "根蒂",
+        "敲声",
+        "纹理"
+      ],
+      "train_counts": {
+        "是": 8,
+        "否": 8
+      },
+      "test_counts": {
+        "是": 5,
+        "否": 5
+      },
+      "train_duplicate_pairs": [
+        {
+          "train_id_1": 12,
+          "train_id_2": 15,
+          "label_conflict": false
+        }
+      ],
+      "overlap_pairs": [
+        {
+          "test_id": 1,
+          "train_id": 5,
+          "test_label": "是",
+          "train_label": "是",
+          "label_conflict": false
+        },
+        {
+          "test_id": 3,
+          "train_id": 2,
+          "test_label": "是",
+          "train_label": "是",
+          "label_conflict": false
+        },
+        {
+          "test_id": 4,
+          "train_id": 16,
+          "test_label": "是",
+          "train_label": "否",
+          "label_conflict": true
+        },
+        {
+          "test_id": 5,
+          "train_id": 5,
+          "test_label": "是",
+          "train_label": "是",
+          "label_conflict": false
+        },
+        {
+          "test_id": 6,
+          "train_id": 6,
+          "test_label": "否",
+          "train_label": "是",
+          "label_conflict": true
+        },
+        {
+          "test_id": 7,
+          "train_id": 7,
+          "test_label": "否",
+          "train_label": "是",
+          "label_conflict": true
+        },
+        {
+          "test_id": 9,
+          "train_id": 9,
+          "test_label": "否",
+          "train_label": "否",
+          "label_conflict": false
+        }
+      ],
+      "n_overlap_test": 7,
+      "n_conflicting_overlap_test": 3
+    },
+    "2": {
+      "train_shape": [
+        17,
+        7
+      ],
+      "test_shape": [
+        5,
+        7
+      ],
+      "features": [
+        "色泽",
+        "根蒂",
+        "敲声",
+        "纹理",
+        "密度"
+      ],
+      "train_counts": {
+        "否": 9,
+        "是": 8
+      },
+      "test_counts": {
+        "是": 3,
+        "否": 2
+      },
+      "train_duplicate_pairs": [],
+      "overlap_pairs": [
+        {
+          "test_id": 4,
+          "train_id": 9,
+          "test_label": "否",
+          "train_label": "否",
+          "label_conflict": false
+        },
+        {
+          "test_id": 5,
+          "train_id": 10,
+          "test_label": "否",
+          "train_label": "否",
+          "label_conflict": false
+        }
+      ],
+      "n_overlap_test": 2,
+      "n_conflicting_overlap_test": 0
+    }
+  },
+  "models": [
+    {
+      "dataset": 1,
+      "algorithm": "ID3",
+      "stage": "unpruned",
+      "max_depth": "unlimited",
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.7,
+      "test_correct": 7,
+      "test_total": 10,
+      "macro_f1": 0.696969696969697,
+      "nodes": 12,
+      "leaves": 8,
+      "depth": 3,
+      "train_metrics": {
+        "accuracy": 1.0,
+        "correct": 16,
+        "total": 16,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            8,
+            0
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.7,
+        "correct": 7,
+        "total": 10,
+        "macro_precision": 0.7083333333333333,
+        "macro_recall": 0.7,
+        "macro_f1": 0.696969696969697,
+        "confusion_matrix": [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "root_feature": "纹理",
+      "root_threshold": null
+    },
+    {
+      "dataset": 1,
+      "algorithm": "ID3",
+      "stage": "pruned",
+      "max_depth": 1,
+      "train_accuracy": 0.875,
+      "test_accuracy": 0.8,
+      "test_correct": 8,
+      "test_total": 10,
+      "macro_f1": 0.8,
+      "nodes": 4,
+      "leaves": 3,
+      "depth": 1,
+      "train_metrics": {
+        "accuracy": 0.875,
+        "correct": 14,
+        "total": 16,
+        "macro_precision": 0.875,
+        "macro_recall": 0.875,
+        "macro_f1": 0.875,
+        "confusion_matrix": [
+          [
+            7,
+            1
+          ],
+          [
+            1,
+            7
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.8,
+        "correct": 8,
+        "total": 10,
+        "macro_precision": 0.8,
+        "macro_recall": 0.8,
+        "macro_f1": 0.8,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "root_feature": "纹理",
+      "root_threshold": null
+    },
+    {
+      "dataset": 1,
+      "algorithm": "C4.5",
+      "stage": "unpruned",
+      "max_depth": "unlimited",
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.7,
+      "test_correct": 7,
+      "test_total": 10,
+      "macro_f1": 0.696969696969697,
+      "nodes": 11,
+      "leaves": 7,
+      "depth": 3,
+      "train_metrics": {
+        "accuracy": 1.0,
+        "correct": 16,
+        "total": 16,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            8,
+            0
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.7,
+        "correct": 7,
+        "total": 10,
+        "macro_precision": 0.7083333333333333,
+        "macro_recall": 0.7,
+        "macro_f1": 0.696969696969697,
+        "confusion_matrix": [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "root_feature": "纹理",
+      "root_threshold": null
+    },
+    {
+      "dataset": 1,
+      "algorithm": "C4.5",
+      "stage": "pruned",
+      "max_depth": 1,
+      "train_accuracy": 0.875,
+      "test_accuracy": 0.8,
+      "test_correct": 8,
+      "test_total": 10,
+      "macro_f1": 0.8,
+      "nodes": 4,
+      "leaves": 3,
+      "depth": 1,
+      "train_metrics": {
+        "accuracy": 0.875,
+        "correct": 14,
+        "total": 16,
+        "macro_precision": 0.875,
+        "macro_recall": 0.875,
+        "macro_f1": 0.875,
+        "confusion_matrix": [
+          [
+            7,
+            1
+          ],
+          [
+            1,
+            7
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.8,
+        "correct": 8,
+        "total": 10,
+        "macro_precision": 0.8,
+        "macro_recall": 0.8,
+        "macro_f1": 0.8,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "root_feature": "纹理",
+      "root_threshold": null
+    },
+    {
+      "dataset": 1,
+      "algorithm": "CART",
+      "stage": "unpruned",
+      "max_depth": "unlimited",
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.7,
+      "test_correct": 7,
+      "test_total": 10,
+      "macro_f1": 0.696969696969697,
+      "nodes": 9,
+      "leaves": 5,
+      "depth": 3,
+      "train_metrics": {
+        "accuracy": 1.0,
+        "correct": 16,
+        "total": 16,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            8,
+            0
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.7,
+        "correct": 7,
+        "total": 10,
+        "macro_precision": 0.7083333333333333,
+        "macro_recall": 0.7,
+        "macro_f1": 0.696969696969697,
+        "confusion_matrix": [
+          [
+            3,
+            2
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "root_feature": "纹理",
+      "root_threshold": null
+    },
+    {
+      "dataset": 1,
+      "algorithm": "CART",
+      "stage": "pruned",
+      "max_depth": 1,
+      "train_accuracy": 0.875,
+      "test_accuracy": 0.8,
+      "test_correct": 8,
+      "test_total": 10,
+      "macro_f1": 0.8,
+      "nodes": 3,
+      "leaves": 2,
+      "depth": 1,
+      "train_metrics": {
+        "accuracy": 0.875,
+        "correct": 14,
+        "total": 16,
+        "macro_precision": 0.875,
+        "macro_recall": 0.875,
+        "macro_f1": 0.875,
+        "confusion_matrix": [
+          [
+            7,
+            1
+          ],
+          [
+            1,
+            7
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.8,
+        "correct": 8,
+        "total": 10,
+        "macro_precision": 0.8,
+        "macro_recall": 0.8,
+        "macro_f1": 0.8,
+        "confusion_matrix": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            4
+          ]
+        ]
+      },
+      "root_feature": "纹理",
+      "root_threshold": null
+    },
+    {
+      "dataset": 2,
+      "algorithm": "C4.5",
+      "stage": "unpruned",
+      "max_depth": "unlimited",
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.8,
+      "test_correct": 4,
+      "test_total": 5,
+      "macro_f1": 0.8,
+      "nodes": 8,
+      "leaves": 5,
+      "depth": 3,
+      "train_metrics": {
+        "accuracy": 1.0,
+        "correct": 17,
+        "total": 17,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            9,
+            0
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.8,
+        "correct": 4,
+        "total": 5,
+        "macro_precision": 0.8333333333333333,
+        "macro_recall": 0.8333333333333333,
+        "macro_f1": 0.8,
+        "confusion_matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "root_feature": "密度",
+      "root_threshold": 0.3815
+    },
+    {
+      "dataset": 2,
+      "algorithm": "C4.5",
+      "stage": "pruned",
+      "max_depth": 2,
+      "train_accuracy": 0.9411764705882353,
+      "test_accuracy": 0.6,
+      "test_correct": 3,
+      "test_total": 5,
+      "macro_f1": 0.5833333333333333,
+      "nodes": 6,
+      "leaves": 4,
+      "depth": 2,
+      "train_metrics": {
+        "accuracy": 0.9411764705882353,
+        "correct": 16,
+        "total": 17,
+        "macro_precision": 0.95,
+        "macro_recall": 0.9375,
+        "macro_f1": 0.9403508771929825,
+        "confusion_matrix": [
+          [
+            9,
+            0
+          ],
+          [
+            1,
+            7
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "correct": 3,
+        "total": 5,
+        "macro_precision": 0.75,
+        "macro_recall": 0.6666666666666666,
+        "macro_f1": 0.5833333333333333,
+        "confusion_matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "root_feature": "密度",
+      "root_threshold": 0.3815
+    },
+    {
+      "dataset": 2,
+      "algorithm": "CART",
+      "stage": "unpruned",
+      "max_depth": "unlimited",
+      "train_accuracy": 1.0,
+      "test_accuracy": 0.6,
+      "test_correct": 3,
+      "test_total": 5,
+      "macro_f1": 0.5833333333333333,
+      "nodes": 9,
+      "leaves": 5,
+      "depth": 3,
+      "train_metrics": {
+        "accuracy": 1.0,
+        "correct": 17,
+        "total": 17,
+        "macro_precision": 1.0,
+        "macro_recall": 1.0,
+        "macro_f1": 1.0,
+        "confusion_matrix": [
+          [
+            9,
+            0
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "correct": 3,
+        "total": 5,
+        "macro_precision": 0.75,
+        "macro_recall": 0.6666666666666666,
+        "macro_f1": 0.5833333333333333,
+        "confusion_matrix": [
+          [
+            2,
+            0
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "root_feature": "纹理",
+      "root_threshold": null
+    },
+    {
+      "dataset": 2,
+      "algorithm": "CART",
+      "stage": "pruned",
+      "max_depth": 1,
+      "train_accuracy": 0.8235294117647058,
+      "test_accuracy": 0.6,
+      "test_correct": 3,
+      "test_total": 5,
+      "macro_f1": 0.5833333333333333,
+      "nodes": 3,
+      "leaves": 2,
+      "depth": 1,
+      "train_metrics": {
+        "accuracy": 0.8235294117647058,
+        "correct": 14,
+        "total": 17,
+        "macro_precision": 0.8263888888888888,
+        "macro_recall": 0.8263888888888888,
+        "macro_f1": 0.8235294117647058,
+        "confusion_matrix": [
+          [
+            7,
+            2
+          ],
+          [
+            1,
+            7
+          ]
+        ]
+      },
+      "test_metrics": {
+        "accuracy": 0.6,
+        "correct": 3,
+        "total": 5,
+        "macro_precision": 0.5833333333333333,
+        "macro_recall": 0.5833333333333333,
+        "macro_f1": 0.5833333333333333,
+        "confusion_matrix": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ]
+      },
+      "root_feature": "纹理",
+      "root_threshold": null
+    }
+  ],
+  "selected_depths": {
+    "dataset1_ID3": 1,
+    "dataset1_C4.5": 1,
+    "dataset1_CART": 1,
+    "dataset2_C4.5": 2,
+    "dataset2_CART": 1
+  }
+}

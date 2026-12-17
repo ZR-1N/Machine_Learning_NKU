@@ -1,0 +1,117 @@
+{
+  "prediction": "否",
+  "counts": {
+    "是": 8,
+    "否": 9
+  },
+  "n_samples": 17,
+  "depth": 0,
+  "feature": "密度",
+  "kind": "continuous",
+  "threshold": 0.3815,
+  "left_values": [],
+  "known_values": [],
+  "children": {
+    "le": {
+      "prediction": "否",
+      "counts": {
+        "否": 4
+      },
+      "n_samples": 4,
+      "depth": 1,
+      "feature": null,
+      "kind": null,
+      "threshold": null,
+      "left_values": [],
+      "known_values": [],
+      "children": {},
+      "gain": 0.0,
+      "gain_ratio": 0.0,
+      "weighted_gini": 0.0,
+      "stop_reason": "pure"
+    },
+    "gt": {
+      "prediction": "是",
+      "counts": {
+        "是": 8,
+        "否": 5
+      },
+      "n_samples": 13,
+      "depth": 1,
+      "feature": "纹理",
+      "kind": "categorical",
+      "threshold": null,
+      "left_values": [],
+      "known_values": [
+        "模糊",
+        "清晰",
+        "稍糊"
+      ],
+      "children": {
+        "模糊": {
+          "prediction": "否",
+          "counts": {
+            "否": 1
+          },
+          "n_samples": 1,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        },
+        "清晰": {
+          "prediction": "是",
+          "counts": {
+            "是": 7
+          },
+          "n_samples": 7,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        },
+        "稍糊": {
+          "prediction": "否",
+          "counts": {
+            "是": 1,
+            "否": 4
+          },
+          "n_samples": 5,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "max_depth"
+        }
+      },
+      "gain": 0.6835719528431211,
+      "gain_ratio": 0.5275542262943093,
+      "weighted_gini": 0.12307692307692303,
+      "stop_reason": ""
+    }
+  },
+  "gain": 0.2624392604045632,
+  "gain_ratio": 0.3334143008319849,
+  "weighted_gini": 0.3619909502262443,
+  "stop_reason": ""
+}

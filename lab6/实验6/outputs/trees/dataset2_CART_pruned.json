@@ -1,0 +1,65 @@
+{
+  "prediction": "否",
+  "counts": {
+    "是": 8,
+    "否": 9
+  },
+  "n_samples": 17,
+  "depth": 0,
+  "feature": "纹理",
+  "kind": "subset",
+  "threshold": null,
+  "left_values": [
+    "模糊",
+    "稍糊"
+  ],
+  "known_values": [
+    "模糊",
+    "清晰",
+    "稍糊"
+  ],
+  "children": {
+    "in": {
+      "prediction": "否",
+      "counts": {
+        "是": 1,
+        "否": 7
+      },
+      "n_samples": 8,
+      "depth": 1,
+      "feature": null,
+      "kind": null,
+      "threshold": null,
+      "left_values": [],
+      "known_values": [],
+      "children": {},
+      "gain": 0.0,
+      "gain_ratio": 0.0,
+      "weighted_gini": 0.0,
+      "stop_reason": "max_depth"
+    },
+    "out": {
+      "prediction": "是",
+      "counts": {
+        "是": 7,
+        "否": 2
+      },
+      "n_samples": 9,
+      "depth": 1,
+      "feature": null,
+      "kind": null,
+      "threshold": null,
+      "left_values": [],
+      "known_values": [],
+      "children": {},
+      "gain": 0.0,
+      "gain_ratio": 0.0,
+      "weighted_gini": 0.0,
+      "stop_reason": "max_depth"
+    }
+  },
+  "gain": 0.33712865788827096,
+  "gain_ratio": 0.337972729107721,
+  "weighted_gini": 0.28594771241830064,
+  "stop_reason": ""
+}

@@ -1,0 +1,194 @@
+{
+  "prediction": "否",
+  "counts": {
+    "是": 8,
+    "否": 8
+  },
+  "n_samples": 16,
+  "depth": 0,
+  "feature": "纹理",
+  "kind": "subset",
+  "threshold": null,
+  "left_values": [
+    "模糊",
+    "稍糊"
+  ],
+  "known_values": [
+    "模糊",
+    "清晰",
+    "稍糊"
+  ],
+  "children": {
+    "in": {
+      "prediction": "否",
+      "counts": {
+        "是": 1,
+        "否": 7
+      },
+      "n_samples": 8,
+      "depth": 1,
+      "feature": "色泽",
+      "kind": "subset",
+      "threshold": null,
+      "left_values": [
+        "乌黑"
+      ],
+      "known_values": [
+        "乌黑",
+        "浅白",
+        "青绿"
+      ],
+      "children": {
+        "in": {
+          "prediction": "否",
+          "counts": {
+            "是": 1,
+            "否": 1
+          },
+          "n_samples": 2,
+          "depth": 2,
+          "feature": "敲声",
+          "kind": "subset",
+          "threshold": null,
+          "left_values": [
+            "沉闷"
+          ],
+          "known_values": [
+            "沉闷",
+            "浊响"
+          ],
+          "children": {
+            "in": {
+              "prediction": "否",
+              "counts": {
+                "否": 1
+              },
+              "n_samples": 1,
+              "depth": 3,
+              "feature": null,
+              "kind": null,
+              "threshold": null,
+              "left_values": [],
+              "known_values": [],
+              "children": {},
+              "gain": 0.0,
+              "gain_ratio": 0.0,
+              "weighted_gini": 0.0,
+              "stop_reason": "pure"
+            },
+            "out": {
+              "prediction": "是",
+              "counts": {
+                "是": 1
+              },
+              "n_samples": 1,
+              "depth": 3,
+              "feature": null,
+              "kind": null,
+              "threshold": null,
+              "left_values": [],
+              "known_values": [],
+              "children": {},
+              "gain": 0.0,
+              "gain_ratio": 0.0,
+              "weighted_gini": 0.0,
+              "stop_reason": "pure"
+            }
+          },
+          "gain": 1.0,
+          "gain_ratio": 1.0,
+          "weighted_gini": 0.0,
+          "stop_reason": ""
+        },
+        "out": {
+          "prediction": "否",
+          "counts": {
+            "否": 6
+          },
+          "n_samples": 6,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        }
+      },
+      "gain": 0.2935644431995964,
+      "gain_ratio": 0.36185425731195636,
+      "weighted_gini": 0.125,
+      "stop_reason": ""
+    },
+    "out": {
+      "prediction": "是",
+      "counts": {
+        "是": 7,
+        "否": 1
+      },
+      "n_samples": 8,
+      "depth": 1,
+      "feature": "根蒂",
+      "kind": "subset",
+      "threshold": null,
+      "left_values": [
+        "硬挺"
+      ],
+      "known_values": [
+        "硬挺",
+        "稍蜷",
+        "蜷缩"
+      ],
+      "children": {
+        "in": {
+          "prediction": "否",
+          "counts": {
+            "否": 1
+          },
+          "n_samples": 1,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        },
+        "out": {
+          "prediction": "是",
+          "counts": {
+            "是": 7
+          },
+          "n_samples": 7,
+          "depth": 2,
+          "feature": null,
+          "kind": null,
+          "threshold": null,
+          "left_values": [],
+          "known_values": [],
+          "children": {},
+          "gain": 0.0,
+          "gain_ratio": 0.0,
+          "weighted_gini": 0.0,
+          "stop_reason": "pure"
+        }
+      },
+      "gain": 0.5435644431995964,
+      "gain_ratio": 1.0,
+      "weighted_gini": 0.0,
+      "stop_reason": ""
+    }
+  },
+  "gain": 0.4564355568004036,
+  "gain_ratio": 0.4564355568004036,
+  "weighted_gini": 0.21875,
+  "stop_reason": ""
+}

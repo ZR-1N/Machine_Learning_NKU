@@ -1,0 +1,6 @@
+﻿dataset,algorithm,both_correct,corrected,introduced_errors,both_wrong
+1,ID3,7,1,0,2
+1,C4.5,7,1,0,2
+1,CART,7,1,0,2
+2,C4.5,3,0,1,1
+2,CART,2,1,1,1

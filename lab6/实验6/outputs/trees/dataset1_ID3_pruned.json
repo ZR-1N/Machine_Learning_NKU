@@ -1,0 +1,80 @@
+{
+  "prediction": "否",
+  "counts": {
+    "是": 8,
+    "否": 8
+  },
+  "n_samples": 16,
+  "depth": 0,
+  "feature": "纹理",
+  "kind": "categorical",
+  "threshold": null,
+  "left_values": [],
+  "known_values": [
+    "模糊",
+    "清晰",
+    "稍糊"
+  ],
+  "children": {
+    "模糊": {
+      "prediction": "否",
+      "counts": {
+        "否": 3
+      },
+      "n_samples": 3,
+      "depth": 1,
+      "feature": null,
+      "kind": null,
+      "threshold": null,
+      "left_values": [],
+      "known_values": [],
+      "children": {},
+      "gain": 0.0,
+      "gain_ratio": 0.0,
+      "weighted_gini": 0.0,
+      "stop_reason": "pure"
+    },
+    "清晰": {
+      "prediction": "是",
+      "counts": {
+        "是": 7,
+        "否": 1
+      },
+      "n_samples": 8,
+      "depth": 1,
+      "feature": null,
+      "kind": null,
+      "threshold": null,
+      "left_values": [],
+      "known_values": [],
+      "children": {},
+      "gain": 0.0,
+      "gain_ratio": 0.0,
+      "weighted_gini": 0.0,
+      "stop_reason": "max_depth"
+    },
+    "稍糊": {
+      "prediction": "否",
+      "counts": {
+        "是": 1,
+        "否": 4
+      },
+      "n_samples": 5,
+      "depth": 1,
+      "feature": null,
+      "kind": null,
+      "threshold": null,
+      "left_values": [],
+      "known_values": [],
+      "children": {},
+      "gain": 0.0,
+      "gain_ratio": 0.0,
+      "weighted_gini": 0.0,
+      "stop_reason": "max_depth"
+    }
+  },
+  "gain": 0.5026152487479011,
+  "gain_ratio": 0.34024469543086705,
+  "weighted_gini": 0.20937499999999995,
+  "stop_reason": ""
+}
